@@ -153,9 +153,3 @@ BUTTON LED=0      ← 再按一下
 | `OFF` | LED 置关，**不改变计数** | `led_set(false)` 后打印 `OK LED=0`，不触碰 `s_count` |
 | `STATUS` | 读 LED 与计数 | 打印 `LED=%d COUNT=%u` |
 | `RESET` | **只**清计数，**不改变 LED** | `s_count = 0` 后打印 `OK COUNT=0`，不触碰 LED |
-
-## 4. 遗留 / 下一步
-
-- G1 收尾：`docs/` 补 150 字 Git 基础说明；README 补齐“环境版本 / 编译 / 烧录 / 串口”四段。
-- 提交材料：接线表 + 实物照片（`assets/`）、1–3 分钟实物演示、串口记录截图。
-- 硬件方向不再扩展功能：网络、显示屏、传感器、PCB 都不在本题范围。
